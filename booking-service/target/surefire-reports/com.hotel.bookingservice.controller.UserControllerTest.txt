@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.hotel.bookingservice.controller.UserControllerTest
+-------------------------------------------------------------------------------
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.745 s -- in com.hotel.bookingservice.controller.UserControllerTest

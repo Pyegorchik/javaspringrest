@@ -1,0 +1,15 @@
+/home/pyegor/study/hotel-SPRING/hotel-service/src/main/java/com/hotel/hotelservice/entity/Room.java
+/home/pyegor/study/hotel-SPRING/hotel-service/src/main/java/com/hotel/hotelservice/entity/Hotel.java
+/home/pyegor/study/hotel-SPRING/hotel-service/src/main/java/com/hotel/hotelservice/dto/HotelDto.java
+/home/pyegor/study/hotel-SPRING/hotel-service/src/main/java/com/hotel/hotelservice/HotelServiceApplication.java
+/home/pyegor/study/hotel-SPRING/hotel-service/src/main/java/com/hotel/hotelservice/repository/HotelRepository.java
+/home/pyegor/study/hotel-SPRING/hotel-service/src/main/java/com/hotel/hotelservice/service/HotelService.java
+/home/pyegor/study/hotel-SPRING/hotel-service/src/main/java/com/hotel/hotelservice/dto/RoomDto.java
+/home/pyegor/study/hotel-SPRING/hotel-service/src/main/java/com/hotel/hotelservice/security/SecurityConfig.java
+/home/pyegor/study/hotel-SPRING/hotel-service/src/main/java/com/hotel/hotelservice/security/JwtConfig.java
+/home/pyegor/study/hotel-SPRING/hotel-service/src/main/java/com/hotel/hotelservice/repository/RoomRepository.java
+/home/pyegor/study/hotel-SPRING/hotel-service/src/main/java/com/hotel/hotelservice/security/JwtAuthenticationFilter.java
+/home/pyegor/study/hotel-SPRING/hotel-service/src/main/java/com/hotel/hotelservice/controller/HotelController.java
+/home/pyegor/study/hotel-SPRING/hotel-service/src/main/java/com/hotel/hotelservice/service/RoomService.java
+/home/pyegor/study/hotel-SPRING/hotel-service/src/main/java/com/hotel/hotelservice/dto/RoomRecommendationDto.java
+/home/pyegor/study/hotel-SPRING/hotel-service/src/main/java/com/hotel/hotelservice/controller/RoomController.java

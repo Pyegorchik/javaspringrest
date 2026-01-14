@@ -1,0 +1,46 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Eureka Server",
+            "request": "launch",
+            "mainClass": "com.hotel.eureka.EurekaServerApplication",
+            "projectName": "eureka-server"
+        },
+        {
+            "type": "java",
+            "name": "API Gateway",
+            "request": "launch",
+            "mainClass": "com.hotel.gateway.GatewayApplication",
+            "projectName": "api-gateway"
+        },
+        {
+            "type": "java",
+            "name": "Hotel Service",
+            "request": "launch",
+            "mainClass": "com.hotel.hotelservice.HotelServiceApplication",
+            "projectName": "hotel-service"
+        },
+        {
+            "type": "java",
+            "name": "Booking Service",
+            "request": "launch",
+            "mainClass": "com.hotel.bookingservice.BookingServiceApplication",
+            "projectName": "booking-service"
+        }
+    ],
+    "compounds": [
+        {
+            "name": "All Services",
+            "configurations": [
+                "Eureka Server",
+                "Hotel Service", 
+                "Booking Service",
+                "API Gateway"
+            ]
+        }
+    ],
+    "java.compile.nullAnalysis.mode": "automatic",
+    "java.configuration.updateBuildConfiguration": "interactive"
+}

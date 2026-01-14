@@ -1,0 +1,3 @@
+/home/pyegor/study/hotel-SPRING/api-gateway/src/main/java/com/hotel/gateway/filter/AuthenticationFilter.java
+/home/pyegor/study/hotel-SPRING/api-gateway/src/main/java/com/hotel/gateway/GatewayApplication.java
+/home/pyegor/study/hotel-SPRING/api-gateway/src/main/java/com/hotel/gateway/config/GatewayConfig.java
